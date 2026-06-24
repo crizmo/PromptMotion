@@ -1,7 +1,9 @@
-
 # PromptMotion
 
 PromptMotion is a powerful AI-powered tool that generates multiple frames from script-based descriptions. These frames, when combined, create a story-driven animation sequence, capturing emotional moments with characters and scenes. PromptMotion is ideal for creating animated videos from custom-written scripts, bringing art and storytelling together in a unique way.
+
+https://github.com/user-attachments/assets/8b8ed55b-ce35-4f1e-8dee-4ba247ccd544
+
 
 ## Features
 
